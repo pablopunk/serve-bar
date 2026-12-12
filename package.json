@@ -17,8 +17,8 @@
     "serve-handler": "^6.0.1"
   },
   "devDependencies": {
-    "electron": "^15.5.5",
-    "electron-builder": "^20.41.0",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
     "husky": "^2.3.0",
     "png2icns": "0.0.1",
     "prettier": "*",
