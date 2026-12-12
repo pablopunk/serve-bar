@@ -14,7 +14,7 @@
   "dependencies": {
     "node-notifier": "^8.0.1",
     "portfinder": "^1.0.20",
-    "serve-handler": "^6.0.1"
+    "serve-handler": "^6.1.8"
   },
   "devDependencies": {
     "electron": "^15.5.5",
